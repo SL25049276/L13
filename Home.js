@@ -43,7 +43,7 @@ const Home = ({navigation}) => {
             <TouchableOpacity style={styles.opacityStyle}
                               onPress={()=>
                               {
-                                  navigation.navigate("Edit",{index:index, type:section.title, key:item.key})
+                                  navigation.navigate("Edit",{index:index, type:section.title, key:item.key, datastring:JSON.stringify(mydata)})
                               }
                               }
             >
